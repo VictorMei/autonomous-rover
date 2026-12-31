@@ -108,4 +108,4 @@ Useful flags at the top of `rover_course.ino`:
 
 ## Team
 
-Victor Mei, Kavish Shah, Ayush Parekh — UCLA ENGR 96A, Fall 2026
+Victor Mei, Kavish Shah, Ayush Parekh — UCLA ENGR 1AR, Fall 2026
