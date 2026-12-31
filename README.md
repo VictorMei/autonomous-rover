@@ -9,7 +9,7 @@
 <!-- Add a photo or video here: drag an image into the GitHub editor and it will insert the link -->
 https://github.com/user-attachments/assets/f3047ae6-a7f6-4655-8c69-41ec5eb0e811
 
-<img width="768" height="1024" alt="IMG_5303" src="https://github.com/user-attachments/assets/65d0875d-67e8-4034-88e5-33bb11930a74" />
+<img width="384" height="512" alt="IMG_5303" src="https://github.com/user-attachments/assets/65d0875d-67e8-4034-88e5-33bb11930a74" />
 
 ## The challenge
 
