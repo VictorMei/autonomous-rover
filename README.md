@@ -2,7 +2,7 @@
 
 
 
-# Autonomous Mecanum Rover — UCLA ENGR 96A
+# Autonomous Mecanum Rover — UCLA ENGR 1AR
 
 **1st place out of all teams in a 40-student class (Fall 2026).** Our team of 3 built the fastest rover to autonomously clear the obstacle course, find the target cylinder, pick it up with a claw, and deliver it to the drop zone.
 
